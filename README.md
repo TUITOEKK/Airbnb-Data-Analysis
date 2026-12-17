@@ -490,25 +490,25 @@ The Power BI dashboard consists of four pages:
 
 Presents the overall listing distribution across cities, room types, and property types, together with key market-level indicators.
 
-![Airbnb Market Overview](images/airbnb-market-overview.png)
+![Airbnb Market Overview](images/airbnb-market-overview.jpeg)
 
 ### 2. Pricing and Property Analysis
 
 Examines property pricing and accommodation characteristics, with attention to city-level comparisons and the limitations of the currency information.
 
-![Pricing and Property Analysis](images/pricing-property-analysis.png)
+![Pricing and Property Analysis](images/pricing-property-analysis.jpeg)
 
 ### 3. Host Performance Analysis
 
 Explores host listing portfolios, superhost distribution, identity verification, and host registration trends.
 
-![Host Performance Analysis](images/host-performance-analysis.png)
+![Host Performance Analysis](images/host-performance-analysis.jpeg)
 
 ### 4. Review Activity and Listing Scores
 
 Examines review activity over time and across cities, together with available listing review scores.
 
-![Review Activity and Listing Scores](images/review-activity-listing-scores.png)
+![Review Activity and Listing Scores](images/review-activity-listing-scores.jpeg)
 
 ## Accuracy, Limitations and Business Usefulness
 
